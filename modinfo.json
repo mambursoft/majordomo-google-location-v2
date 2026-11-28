@@ -2,7 +2,7 @@
   "name": "googleconnection",
   "title": "Google Connection v2",
   "module_name": "google_location",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "category": "applications",
   "author": "mambursoft",
   "support": "https://github.com/mambursoft/majordomo-google-location-v2/issues",
